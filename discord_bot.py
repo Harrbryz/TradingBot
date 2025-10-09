@@ -37,4 +37,4 @@ async def send_stock_alerts():
                     percent = round(change * 100, 2)
                     await channel.send(f"🔔 {ticker} {direction} {percent}% hoy. Precio actual: ${price}")
                     last_alert_time[ticker] = now
-
+                    
